@@ -1627,7 +1627,7 @@
     {
       "month": "2026-12",
       "icp": 82.61,
-      "kurs": 18426,
+      "kurs": 18440,
       "pertamax_actual": {
         "jakarta": 15950,
         "sumut": 16300
@@ -1638,7 +1638,7 @@
       },
       "mogas97_estimated": 102.88,
       "updated_via": "oilpriceapi+frankfurter",
-      "updated_at": "2026-12-22T04:53:43.344Z",
+      "updated_at": "2026-12-23T04:03:23.480Z",
       "mogas92_estimated": 97.22,
       "mogas92_estimated_n": 7
     }
@@ -13106,6 +13106,14 @@
       "date": "2026-12-22",
       "icp": 82.61,
       "kurs": 18426,
+      "mogas92_estimated": 97.22,
+      "mogas92_estimated_n": 7,
+      "mogas97_estimated": 102.88
+    },
+    {
+      "date": "2026-12-23",
+      "icp": 82.61,
+      "kurs": 18440,
       "mogas92_estimated": 97.22,
       "mogas92_estimated_n": 7,
       "mogas97_estimated": 102.88
