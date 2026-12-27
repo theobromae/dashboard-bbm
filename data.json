@@ -1638,7 +1638,7 @@
       },
       "mogas97_estimated": 110.01,
       "updated_via": "oilpriceapi+frankfurter",
-      "updated_at": "2026-12-26T03:52:11.378Z",
+      "updated_at": "2026-12-27T03:29:53.590Z",
       "mogas92_estimated": 104.35,
       "mogas92_estimated_n": 7
     }
@@ -13136,6 +13136,14 @@
     },
     {
       "date": "2026-12-26",
+      "icp": 89.75,
+      "kurs": 18440,
+      "mogas92_estimated": 104.35,
+      "mogas92_estimated_n": 7,
+      "mogas97_estimated": 110.01
+    },
+    {
+      "date": "2026-12-27",
       "icp": 89.75,
       "kurs": 18440,
       "mogas92_estimated": 104.35,
