@@ -1641,6 +1641,24 @@
       "updated_at": "2026-12-31T04:23:28.980Z",
       "mogas92_estimated": 100.61,
       "mogas92_estimated_n": 7
+    },
+    {
+      "month": "2027-01",
+      "icp": 85.95,
+      "kurs": 18442,
+      "pertamax_actual": {
+        "jakarta": 15950,
+        "sumut": 16300
+      },
+      "turbo_actual": {
+        "jakarta": 19600,
+        "sumut": 20000
+      },
+      "mogas92_estimated": 100.55,
+      "mogas92_estimated_n": 7,
+      "mogas97_estimated": 106.21,
+      "updated_via": "oilpriceapi+frankfurter",
+      "updated_at": "2027-01-01T04:41:12.407Z"
     }
   ],
   "pbbkb_note": {
@@ -13181,6 +13199,14 @@
       "mogas92_estimated": 100.61,
       "mogas92_estimated_n": 7,
       "mogas97_estimated": 106.27
+    },
+    {
+      "date": "2027-01-01",
+      "icp": 85.95,
+      "kurs": 18442,
+      "mogas92_estimated": 100.55,
+      "mogas92_estimated_n": 7,
+      "mogas97_estimated": 106.21
     }
   ],
   "daily_note": "ICP harian = estimasi regresi Brent+Dubai (kalibrasi R2=0.985, lemah saat guncangan geopolitik ekstrem). Kurs harian = rata-rata Kurs Jual & Beli, data resmi Bank Indonesia (Kurs Transaksi). Histori penuh 2019-01-02 s/d 2026-09-08 sudah terisi; bulan berjalan lanjut ter-update otomatis oleh workflow. Mogas 92/97 historis (mogas92_hist/mogas97_hist) dari TradingView (DCB1+1NA1 / X01), tersedia Sep 2022 - Ags 2024 & awal Jun 2026.",
